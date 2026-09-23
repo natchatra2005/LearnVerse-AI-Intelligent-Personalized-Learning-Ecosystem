@@ -1,0 +1,23 @@
+# Node & Frontend
+node_modules/
+dist/
+.env.local
+
+# Java & Backend
+target/
+*.class
+*.jar
+.mvn/
+.h2.db
+
+# Python & AI Service
+__pycache__/
+*.pyc
+.venv/
+chroma_db/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
